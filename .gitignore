@@ -1,0 +1,16 @@
+# Visual Studio / .NET
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Bb]in/
+[Oo]bj/
+.vs/
+*.user
+*.suo
+*.cache
+*.log
+
+# SQLite / yerel veriler (gerekiyorsa kaldır)
+*.db-journal
+*.sqlite-journal
